@@ -1,0 +1,12 @@
+{
+  "name": "cli",
+  "description": "ContextBridge Claude Code integration. Opens the plan in your browser for review on ExitPlanMode.",
+  "version": "0.1.0",
+  "author": {
+    "name": "ContextBridge AI, Inc."
+  },
+  "homepage": "https://contextbridge.ai",
+  "repository": "https://github.com/contextbridge/claude-plugin",
+  "license": "MIT",
+  "keywords": ["contextbridge", "planning", "review", "hooks", "ExitPlanMode"]
+}

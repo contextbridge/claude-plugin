@@ -1,0 +1,17 @@
+{
+  "name": "contextbridge",
+  "owner": {
+    "name": "ContextBridge AI, Inc.",
+    "email": "support@contextbridge.ai"
+  },
+  "metadata": {
+    "description": "ContextBridge plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "cli",
+      "source": "./cli",
+      "description": "ContextBridge Claude Code integration — opens plan reviews in the browser on ExitPlanMode."
+    }
+  ]
+}
