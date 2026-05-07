@@ -9,9 +9,13 @@
   },
   "plugins": [
     {
-      "name": "cli",
-      "source": "./cli",
-      "description": "ContextBridge Claude Code integration — opens plan reviews in the browser on ExitPlanMode."
+      "name": "planbridge",
+      "source": {
+        "source": "github",
+        "repo": "contextbridge/planbridge",
+        "path": "harnessIntegrations/claude"
+      },
+      "description": "PlanBridge — opens plan reviews in the browser on ExitPlanMode."
     }
   ]
 }

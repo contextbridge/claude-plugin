@@ -14,5 +14,3 @@ jobs:
           node-version: "20"
       - run: npm install -g @anthropic-ai/claude-code
       - run: claude plugin validate .
-      - run: claude plugin validate ./cli
-      - run: jq empty cli/hooks/hooks.json
