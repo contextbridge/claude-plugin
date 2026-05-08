@@ -11,8 +11,8 @@
     {
       "name": "planbridge",
       "source": {
-        "source": "github",
-        "repo": "contextbridge/planbridge",
+        "source": "git-subdir",
+        "url": "contextbridge/planbridge",
         "path": "harnessIntegrations/claude"
       },
       "description": "PlanBridge — opens plan reviews in the browser on ExitPlanMode."
